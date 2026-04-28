@@ -7,7 +7,7 @@ namespace EcommerceBanca.API.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]
-[Authorize(Roles = "GERENTE")] // 🔐 SOLO GERENTE VE LOGS
+[Authorize(Roles = "GERENTE")] //  SOLO GERENTE VE LOGS
 public class LogsController : ControllerBase
 {
     private readonly AppDbContext _context;
@@ -17,7 +17,7 @@ public class LogsController : ControllerBase
         _context = context;
     }
 
-    // 📊 VER TODOS LOS LOGS
+    //  VER TODOS LOS LOGS
     [HttpGet]
     public async Task<IActionResult> GetLogs()
     {
@@ -28,7 +28,7 @@ public class LogsController : ControllerBase
         return Ok(logs);
     }
 
-    // 🔍 FILTRAR POR USUARIO
+    // FILTRAR POR USUARIO
     [HttpGet("usuario/{nombre}")]
     public async Task<IActionResult> GetLogsPorUsuario(string nombre)
     {
@@ -40,7 +40,7 @@ public class LogsController : ControllerBase
         return Ok(logs);
     }
 
-    // 📅 FILTRAR POR FECHA
+    // FILTRAR POR FECHA
     [HttpGet("fecha")]
     public async Task<IActionResult> GetLogsPorFecha(DateTime desde, DateTime hasta)
     {
