@@ -1,0 +1,11 @@
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Domain\bin\Debug\net8.0\EcommerceBanca.Domain.deps.json
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Domain\bin\Debug\net8.0\EcommerceBanca.Domain.dll
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Domain\bin\Debug\net8.0\EcommerceBanca.Domain.pdb
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Domain\obj\Debug\net8.0\EcommerceBanca.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Domain\obj\Debug\net8.0\EcommerceBanca.Domain.AssemblyInfoInputs.cache
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Domain\obj\Debug\net8.0\EcommerceBanca.Domain.AssemblyInfo.cs
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Domain\obj\Debug\net8.0\EcommerceBanca.Domain.csproj.CoreCompileInputs.cache
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Domain\obj\Debug\net8.0\EcommerceBanca.Domain.dll
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Domain\obj\Debug\net8.0\refint\EcommerceBanca.Domain.dll
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Domain\obj\Debug\net8.0\EcommerceBanca.Domain.pdb
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Domain\obj\Debug\net8.0\ref\EcommerceBanca.Domain.dll

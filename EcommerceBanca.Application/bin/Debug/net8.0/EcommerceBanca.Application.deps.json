@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "EcommerceBanca.Application/1.0.0": {
+        "dependencies": {
+          "EcommerceBanca.Domain": "1.0.0"
+        },
+        "runtime": {
+          "EcommerceBanca.Application.dll": {}
+        }
+      },
+      "EcommerceBanca.Domain/1.0.0": {
+        "runtime": {
+          "EcommerceBanca.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EcommerceBanca.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "EcommerceBanca.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "EcommerceBanca.Domain/1.0.0": {
+        "runtime": {
+          "EcommerceBanca.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EcommerceBanca.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

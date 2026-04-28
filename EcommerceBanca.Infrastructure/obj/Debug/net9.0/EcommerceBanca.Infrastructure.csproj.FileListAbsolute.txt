@@ -1,0 +1,17 @@
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Infrastructure\bin\Debug\net9.0\EcommerceBanca.Infrastructure.deps.json
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Infrastructure\bin\Debug\net9.0\EcommerceBanca.Infrastructure.dll
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Infrastructure\bin\Debug\net9.0\EcommerceBanca.Infrastructure.pdb
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Infrastructure\bin\Debug\net9.0\EcommerceBanca.Application.dll
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Infrastructure\bin\Debug\net9.0\EcommerceBanca.Domain.dll
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Infrastructure\bin\Debug\net9.0\EcommerceBanca.Domain.pdb
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Infrastructure\bin\Debug\net9.0\EcommerceBanca.Application.pdb
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Infrastructure\obj\Debug\net9.0\EcommerceBanca.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Infrastructure\obj\Debug\net9.0\EcommerceBanca.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Infrastructure\obj\Debug\net9.0\EcommerceBanca.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Infrastructure\obj\Debug\net9.0\EcommerceBanca.Infrastructure.AssemblyInfo.cs
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Infrastructure\obj\Debug\net9.0\EcommerceBanca.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Infrastructure\obj\Debug\net9.0\Ecommerc.EECF4C0D.Up2Date
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Infrastructure\obj\Debug\net9.0\EcommerceBanca.Infrastructure.dll
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Infrastructure\obj\Debug\net9.0\refint\EcommerceBanca.Infrastructure.dll
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Infrastructure\obj\Debug\net9.0\EcommerceBanca.Infrastructure.pdb
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Infrastructure\obj\Debug\net9.0\ref\EcommerceBanca.Infrastructure.dll

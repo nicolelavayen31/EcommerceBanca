@@ -1,0 +1,15 @@
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Application\bin\Debug\net8.0\EcommerceBanca.Application.deps.json
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Application\bin\Debug\net8.0\EcommerceBanca.Application.dll
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Application\bin\Debug\net8.0\EcommerceBanca.Application.pdb
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Application\bin\Debug\net8.0\EcommerceBanca.Domain.dll
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Application\bin\Debug\net8.0\EcommerceBanca.Domain.pdb
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Application\obj\Debug\net8.0\EcommerceBanca.Application.csproj.AssemblyReference.cache
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Application\obj\Debug\net8.0\EcommerceBanca.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Application\obj\Debug\net8.0\EcommerceBanca.Application.AssemblyInfoInputs.cache
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Application\obj\Debug\net8.0\EcommerceBanca.Application.AssemblyInfo.cs
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Application\obj\Debug\net8.0\EcommerceBanca.Application.csproj.CoreCompileInputs.cache
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Application\obj\Debug\net8.0\Ecommerc.D7522187.Up2Date
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Application\obj\Debug\net8.0\EcommerceBanca.Application.dll
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Application\obj\Debug\net8.0\refint\EcommerceBanca.Application.dll
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Application\obj\Debug\net8.0\EcommerceBanca.Application.pdb
+C:\Users\angie.lavayen\EcommerceBanca\EcommerceBanca.Application\obj\Debug\net8.0\ref\EcommerceBanca.Application.dll
